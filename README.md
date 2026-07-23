@@ -39,24 +39,15 @@ This project uses the **Amazon Sale Report** dataset obtained from **Kaggle**. T
 
 
 | Attribute | Details |
-
 |-----------|---------|
-
 | **Dataset** | Amazon Sale Report | 
-
 | **Source** | Kaggle |
-
 | **File Name** | Amazon Sale Report Cleaned.csv |
-
 | **Total Records** | 128,976 |
-
 | **Total Columns** | 23 |
-
 | **Tool Used** | MySQL Workbench | 
 
-
 ### Key Columns
-
 
 - `order_id`	
 - `date`
@@ -151,7 +142,7 @@ The SQL analysis identified several important trends related to sales performanc
 
 #### Business Question: How is the business performing?
 
-![Total Sales Revenue](Outputs/S3. Sales Analysis Outputs/3.1 Total Sales Revenue OP.png)
+![Total Sales Revenue](https://raw.githubusercontent.com/ANJU-SOMU/Amazon-E-commerce-Sales-Analysis-SQL/main/Outputs/S3.%20Sales%20Analysis%20Outputs/3.1%20Total%20Sales%20Revenue%20OP.png)
 
 *Figure 1: SQL query output showing total sales revenue.*
 
@@ -176,7 +167,7 @@ These metrics provide a solid baseline for evaluating future sales trends, produ
 
 #### Business Question: Which product category drives business growth?
 
-![Revenue by Product Category](Outputs/S4. Product Analysis Outputs/4.7 Revenue by Product Category OP.png)
+![Revenue by Product Category](https://raw.githubusercontent.com/ANJU-SOMU/Amazon-E-commerce-Sales-Analysis-SQL/main/Outputs/S4.%20Product%20Analysis%20Outputs/4.7%20Revenue%20by%20Product%20Category%20OP.png)
 
 *Figure 2: SQL query output showing revenue by product category.*
 
@@ -202,7 +193,7 @@ The business is primarily driven by **Set** and **Kurta** products, which consis
 
 #### Business Question: How effective is the fulfilment process in delivering customer orders?
 
-![Revenue by Fulfilment Method](Outputs/S5. Fulfilment Analysis Outputs/5.2 Revenue by fulfilment method OP.png)
+![Revenue by Fulfilment Method](https://raw.githubusercontent.com/ANJU-SOMU/Amazon-E-commerce-Sales-Analysis-SQL/main/Outputs/S5.%20Fulfilment%20Analysis%20Outputs/5.2%20Revenue%20by%20fulfilment%20method%20OP.png)
 
 *Figure 3: SQL query output showing revenue by fulfilment method.*
 
@@ -231,8 +222,7 @@ The fulfilment process appears to be operating efficiently, with Amazon Fulfilme
 ### Shipping Performance
 
 #### Business Question: Which locations receive the highest order volumes, and what shipping service level is most commonly used?
-
-![Top States by Orders](Outputs/S6. Shipping Analysis Outputs/6.1 Top 10 states by order OP.png)
+![Top States by Orders](https://raw.githubusercontent.com/ANJU-SOMU/Amazon-E-commerce-Sales-Analysis-SQL/main/Outputs/S6.%20Shipping%20Analysis%20Outputs/6.1%20Top%2010%20states%20by%20order%20OP.png)![Top States by Orders](Outputs/S6. Shipping Analysis Outputs/6.1 Top 10 states by order OP.png)
 
 *Figure 4: SQL query output showing Top States by Order.*
 
@@ -260,7 +250,7 @@ Customer demand is heavily concentrated in large metropolitan regions, particula
 
 #### Business Question: Which customer segment contributes more to the business?
 
-![B2B vs B2C Revenue](Outputs/S7. Customer Analysis Outputs/7.2 Revenue by cust type b2b OP.png)
+![B2B vs B2C Revenue](https://raw.githubusercontent.com/ANJU-SOMU/Amazon-E-commerce-Sales-Analysis-SQL/main/Outputs/S7.%20Customer%20Analysis%20Outputs/7.2%20Revenue%20by%20cust%20type%20b2b%20OP.png)
 
 *Figure 5: SQL query output showing the most contributing customer type.*
 
@@ -284,29 +274,37 @@ Customer demand is heavily concentrated in large metropolitan regions, particula
 
 The business is heavily dependent on the B2C customer segment, which drives nearly all orders and revenue. While the B2B segment currently contributes minimally, it presents an opportunity for future growth if the company chooses to expand its wholesale or enterprise customer base.
 
+---
 
 ## Conclusion
 
 The findings demonstrate how SQL can be used to answer business questions and support data-driven decisions related to inventory planning, operational efficiency, shipping strategy, and customer segmentation.
+
+---
 
 ## Repository Structure
 
 ```text
 Amazon-E-commerce-Sales-Analysis-SQL
 │
-├── Dataset/
-├── Outputs/
-├── SQL Scripts/
+├── Outputs
+│   ├── S1. Data Exploration Outputs
+│   ├── S2. Data Cleaning and Quality Check Outputs
+│   ├── S3. Sales Analysis Outputs
+│   ├── S4. Product Analysis Outputs
+│   ├── S5. Fulfilment Analysis Outputs
+│   ├── S6. Shipping Analysis Outputs
+│   └── S7. Customer Analysis Outputs
+│
+├── SQL Scripts
+│   ├── 01_database_setup.sql
+│   └── 02_amazon_sales_analysis.sql
+│
 └── README.md
+```
+---
 
 ## Author
 
 **Anju Somu**
-
-
-
-
-
-
-
 
