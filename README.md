@@ -30,9 +30,11 @@ This project analyzes Amazon E-Commerce sales data using SQL in MySQL Workbench 
 ## Dataset Description
 
 
-This project uses the **Amazon Sale Report** dataset obtained from **Kaggle**. The dataset contains Amazon E-Commerce order records, including order details, product information, fulfilment methods, shipping details, customer type, and sales amounts. The dataset was cleaned before being imported into **MySQL Workbench** for data exploration, analysis, and business insight generation.
+This project uses the **Amazon Sale Report** dataset from the Kaggle dataset **"Unlock Profits with E-Commerce Sales Data"**. The dataset contains Amazon e-commerce order records, including order details, product information, fulfilment methods, shipping details, customer type, and sales amounts. The dataset was cleaned before being imported into **MySQL Workbench** for data exploration, analysis, and business insight generation.
 
-> **Note:** The dataset is not included in this repository because it exceeds GitHub's web upload size limit. It can be downloaded from the original Kaggle source.
+> **Note:** The cleaned dataset used in this project is not included in this repository because it exceeds GitHub's web upload size limit. The original dataset can be downloaded from Kaggle:
+>
+> https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data
 
 
 ### Dataset Summary
@@ -307,4 +309,6 @@ Amazon-E-commerce-Sales-Analysis-SQL
 ## Author
 
 **Anju Somu**
+
+Aspiring Data Analyst 
 
